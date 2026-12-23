@@ -22,7 +22,7 @@ Clearing browser site data may erase the local calendar. Export backups regularl
 
 Repository Settings → Pages → Deploy from a branch → main → /(root).
 
-Website: https://brad-hobswd.github.io/calendar/
+Website: https://brad-hobbswd.github.io/calendar/
 
 ## Imports
 
