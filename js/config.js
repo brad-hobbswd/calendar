@@ -1,1 +1,2 @@
-// This calendar version stores entries locally in the browser. No database connection is configured.\nwindow.APP_CONFIG={};\n
+// Browser-only calendar. No external database configuration is used.
+window.APP_CONFIG = {};
